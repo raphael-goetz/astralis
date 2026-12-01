@@ -1,7 +1,7 @@
 plugins {
     id 'java'
     id 'org.jetbrains.kotlin.jvm' version '2.4.20'
-    id 'com.github.johnrengelman.shadow' version '8.3.11'
+    id 'com.gradleup.shadow' version '8.3.11'
     id 'maven-publish'
 }
 
